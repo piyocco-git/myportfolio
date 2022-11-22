@@ -1,0 +1,225 @@
+@charset "UTF-8";
+
+/* 画面のスタイルシート */
+
+body {
+    font-family: Avenir;
+    color: #555353;
+    margin: 0;
+    min-width: 1076px;
+}
+
+/* [header]のスタイルシート */
+
+.block-header {
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    margin: 0;
+    box-shadow: 0 6px #ce5e5e;
+}
+
+.block-header ul {
+    list-style: none;
+    display: flex;
+    -webkit-justify-content: left;
+    margin: 5px;
+    padding-left: 10px;
+    align-items: flex-start;
+    text-align: center;
+}
+
+.block-header li {
+    margin: 7px;
+    margin-bottom: 3px;
+}
+.block-header li img {
+    display: inline-block;
+    vertical-align:top;
+    height: 42px;
+}
+
+.block-header li p {
+    margin: 0;
+    font-size: 18px;
+    border-bottom: 5px dotted gray;
+}
+
+.block-main {
+    text-align: left;
+    margin-top: 10px;
+    padding-bottom: 300px;
+	width: 100%;
+    display: inline-block;
+    background-image:url("./img/sayaka.png");
+    background-size: 45%;
+    background-position: right 5% bottom;
+    background-repeat: no-repeat;
+}
+.contents ul {
+ margin-top: 140px;
+}
+.contents li {
+    list-style: none;
+	margin-left: 100px;
+}
+
+.contents li p {
+    margin: 10px 0;
+}
+
+.main-text {
+    list-style: none;
+}
+
+.block-main h1 {
+    font-weight:normal;
+    font-size: 126px;
+    margin: 0;
+    line-height: 1;
+}
+
+.block-main p {
+    font-size: 30px;
+    color: #ce5e5e;
+    margin: 0;
+}
+.block-about {
+ background-color: #ce5e5e;
+ color: white;
+ 
+    text-align: center;
+}
+
+.block-about h3 {
+    font-weight: normal;
+    font-size: 32px;
+}
+
+.block-about h4 {
+    font-weight: normal;
+    font-size: 20px;
+    margin: 0px 380px 40px;
+}
+
+.headline {
+ text-align: center;
+ font-size: 25px;
+ margin: 0;
+ padding: 20px;
+}
+
+
+.block-about p {
+ text-align: center;
+}
+
+.icon-list {
+    list-style: none;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0 0 20px;
+    display: flex;
+    -webkit-justify-content: center;
+}
+
+.icon-list img {
+ width: 80px;
+}
+.icon-list li {
+ margin-right: 25px;
+}
+
+.block-projects a {
+    background-color: #ce5e5e;
+    display: flex;
+	justify-content: center;
+	align-items: center;
+	position: relative;
+	width: 150px;
+	height: 60px;
+	color: white;
+	font-size: 18px;
+	font-weight: 700;
+	text-decoration: none;
+	transition: 0.3s;
+    margin: 10px;
+}
+
+.headline span {
+ color:#ce5e5e;
+}
+
+.block-projects ul {
+    list-style: none;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0;
+    display: flex;
+    -webkit-justify-content: center;
+}
+
+.block-projects li {
+    margin-right: 100px;
+    text-align: center;
+}
+
+.block-projects li img {
+ border: 5px solid #ce5e5e;
+}
+
+.block-projects li h3 {
+ font-size: 32px;
+ font-weight: normal;
+}
+
+.block-projects li h3::after{
+	content: "";
+	width: 3px;
+	display: block;
+	transform: translate(100%);
+	width: 33%;
+	height: 3px;
+	background-color: #AAADAE;
+    margin-top:16px;
+}
+
+.link li {
+	margin: 0;
+}
+
+.block-contact ul {
+    list-style: none;
+    width: 100%;
+    margin: 30px auto;
+    padding: 0;
+    display: flex;
+    -webkit-justify-content: center;
+}
+
+.block-contact li {
+ text-align: center;
+ background-color: #E9EFEF;
+ padding: 30px 120px;
+ margin: 0px 120px;
+ border-bottom: 3px solid #ce5e5e;
+}
+
+.block-contact li span {
+ color: #ce5e5e;
+ border-bottom: 3px dotted #ce5e5e;
+}
+
+.block-contact li img {
+   height: 80px;
+}
+
+.block-footer {
+    clear: both;    
+    text-align: center;
+    font-size: 15px;
+    margin: 50px 0 0px;
+    padding: 5px;
+    background-color: #E9EFEF;
+}
