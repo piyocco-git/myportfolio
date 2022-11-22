@@ -92,15 +92,18 @@ body {
     text-align: center;
 }
 
-.block-about h3 {
+.about_contents {
+ margin: 0 20%;
+}
+
+.about_contents h3 {
     font-weight: normal;
     font-size: 32px;
 }
 
-.block-about h4 {
+.about_contents h4 {
     font-weight: normal;
     font-size: 20px;
-    margin: 0px 380px 40px;
 }
 
 .headline {
@@ -151,7 +154,7 @@ body {
  color:#ce5e5e;
 }
 
-.block-projects ul {
+.projects_contents ul {
     list-style: none;
     width: 100%;
     margin: 30px auto;
@@ -160,21 +163,21 @@ body {
     -webkit-justify-content: center;
 }
 
-.block-projects li {
+.projects_contents li {
     margin-right: 100px;
     text-align: center;
 }
 
-.block-projects li img {
+.projects_contents li img {
  border: 5px solid #ce5e5e;
 }
 
-.block-projects li h3 {
+.projects_contents li h3 {
  font-size: 32px;
  font-weight: normal;
 }
 
-.block-projects li h3::after{
+.projects_contents li h3::after{
 	content: "";
 	width: 3px;
 	display: block;
@@ -222,4 +225,115 @@ body {
     margin: 50px 0 0px;
     padding: 5px;
     background-color: #E9EFEF;
+}
+/* スマホ用スタイルシート */
+ 
+@media screen and (max-width:767px) {
+    body {
+      min-width: 100%;
+    }
+
+    .block-header {
+     box-shadow: 0 3px #ce5e5e;
+    }
+ 
+    .block-header li img {
+     height: 30px;
+    }
+
+    .block-header li p {
+     font-size: 12px;
+    }
+
+    .block-main {
+     background-position: right 10% bottom;
+     padding: 0;
+    }
+ 
+    .contents ul{
+     margin-top: 30px;
+    }
+ 
+    .contents li {
+     margin: 0;
+    }
+ 
+    .contents li h1 {
+     font-size: 50px;
+    }
+
+    .contents li p {
+     font-size: 20px;
+    }
+
+    .block-about h3 {
+     font-size: 18px;
+    }
+
+    .block-about h4 {
+     font-size: 12px;
+     color: white;
+    }
+
+    .icon-list img {
+     width: 50px;
+    }
+
+    .icon-list li {
+     margin-right: 12px;
+    }
+
+    .headline {
+     font-size: 20px;
+    }
+ 
+    .headline img {
+     width: 140px;
+    }
+
+    .projects_contents ul {
+    display: block;
+     max-width: 100%;
+     margin: 0px;
+    }
+
+    .projects_contents li {
+     margin: 10px 10%;
+     margin-bottom: 40px
+    }
+
+    .projects_contents li h3 {
+     font-size: 20px;
+    }
+
+    .projects_contents li p {
+     font-size: 12px;
+    }
+
+    .projects_contents img {
+     width: 100%;
+    }
+
+    .link a {
+     font-size: 12px;
+     width: 100px;
+     height: 40px;
+    }
+
+    .link ul {
+     display: flex;
+    }
+ 
+    .link li {
+     margin: 0;
+    }
+
+    .block-contact ul {
+     display: block;
+    }
+ 
+    .block-contact li {
+     padding: 10px;
+     margin: 30px;
+    }
 }
