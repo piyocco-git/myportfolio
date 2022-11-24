@@ -52,7 +52,7 @@ body {
     padding-bottom: 300px;
 	width: 100%;
     display: inline-block;
-    background-image:image-url('sayaka.PNG');
+    background-image:image-url('./img/sayaka.PNG');
     background-size: 45%;
     background-position: right 5% bottom;
     background-repeat: no-repeat;
@@ -157,15 +157,15 @@ body {
 .projects_contents ul {
     list-style: none;
     width: 100%;
-    margin: 30px auto;
+    margin: 0px;
     padding: 0;
     display: flex;
     -webkit-justify-content: center;
 }
 
 .projects_contents li {
-    margin-right: 100px;
     text-align: center;
+    margin: 20px 5% 0 5%;
 }
 
 .projects_contents li img {
