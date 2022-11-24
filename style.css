@@ -48,13 +48,12 @@ body {
 
 .block-main {
     text-align: left;
-    margin-top: 10px;
-    padding-bottom: 300px;
+    padding-bottom: 500px;
 	width: 100%;
     display: inline-block;
     background-image: url('./img/sayaka.jpg');
     background-size: 100%;
-    background-position: right 0% bottom;
+    background-position: right;
     background-repeat: no-repeat;
 }
 .main-contents ul {
@@ -62,7 +61,7 @@ body {
 }
 .main-contents li {
     list-style: none;
-	margin-left: 100px;
+	margin-left: 4%;
 }
 
 .main-contents li p {
