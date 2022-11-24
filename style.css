@@ -52,13 +52,13 @@ body {
     padding-bottom: 300px;
 	width: 100%;
     display: inline-block;
-    background-image: url('./img/sayaka.PNG');
-    background-size: 45%;
-    background-position: right 5% bottom;
+    background-image: url('./img/sayaka.jpg');
+    background-size: 100%;
+    background-position: right 0% bottom;
     background-repeat: no-repeat;
 }
 .main-contents ul {
- margin-top: 140px;
+    margin-top: 140px;
 }
 .main-contents li {
     list-style: none;
@@ -66,25 +66,21 @@ body {
 }
 
 .main-contents li p {
-    margin: 10px 0;
-}
-
-.main-text {
-    list-style: none;
-}
-
-.block-main h1 {
-    font-weight:normal;
-    font-size: 126px;
-    margin: 0;
-    line-height: 1;
-}
-
-.block-main p {
-    font-size: 30px;
+    margin: 10px;
+    font-size: 45px;
     color: #ce5e5e;
-    margin: 0;
+    margin: 1% 0 0 2%;
 }
+
+.main-contents li h1 {
+    font-size: 200px;
+    margin: 0;
+    line-height: 0.8;
+    font-family: 'Alegreya Sans SC', sans-serif;
+    color: white;
+    text-shadow: 1px 1px 2px black;
+}
+
 .block-about {
  background-color: #ce5e5e;
  color: white;
