@@ -52,20 +52,20 @@ body {
     padding-bottom: 300px;
 	width: 100%;
     display: inline-block;
-    background-image:image-url('./img/phpwebapp.png');
+    background-image: url('./img/sayaka.PNG');
     background-size: 45%;
     background-position: right 5% bottom;
     background-repeat: no-repeat;
 }
-.contents ul {
+.main-contents ul {
  margin-top: 140px;
 }
-.contents li {
+.main-contents li {
     list-style: none;
 	margin-left: 100px;
 }
 
-.contents li p {
+.main-contents li p {
     margin: 10px 0;
 }
 
@@ -170,6 +170,7 @@ body {
 
 .projects_contents li img {
  border: 5px solid #ce5e5e;
+ width: 100%;
 }
 
 .projects_contents li h3 {
