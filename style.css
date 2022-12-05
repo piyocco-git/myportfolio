@@ -48,11 +48,10 @@ body {
 
 .block-main {
     text-align: left;
-    padding-bottom: 500px;
 	width: 100%;
     display: inline-block;
     background-image: url('./img/sayaka.jpg');
-    background-size: 100%;
+    background-size: cover;
     background-position: right;
     background-repeat: no-repeat;
 }
